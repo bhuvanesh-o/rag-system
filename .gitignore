@@ -1,0 +1,17 @@
+# .gitignore
+
+# API key - never push this!
+api_key.env
+.env
+
+# Python stuff
+__pycache__/
+*.pyc
+venv/
+.venv/
+
+# Data files (PDFs can be large)
+data/
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
